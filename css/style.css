@@ -575,9 +575,15 @@ header .container {
 }
 
 .card-2 {
-    bottom: 10%;
+    bottom: 40%;
     right: 0;
-    animation: float 3s ease-in-out infinite 1.5s;
+    animation: float 3s ease-in-out infinite 1.2s;
+}
+
+.card-3 {
+    bottom: 10%;
+    left: 0;
+    animation: float 3s ease-in-out infinite 0.5s;
 }
 
 @keyframes float {
